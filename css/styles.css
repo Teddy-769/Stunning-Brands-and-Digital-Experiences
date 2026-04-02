@@ -1,0 +1,389 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+    color: #111;
+    line-height: 1.5;
+}
+
+/* HERO SECTION */
+.Hero {
+    padding: 60px 80px;
+}
+.hero {
+    background-image: url('../images/background.jpeg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+    
+/* Menu List */
+.hero .menu-items {
+    list-style: none; /* Remove bullets */
+    padding: 0;
+    margin: 0;
+    display: flex; /* Horizontal layout */
+    justify-content: flex-end; /* Center items horizontally */
+    gap: 30px; /* Space between menu items */
+    margin-bottom: 0 ;
+    
+}
+
+/* Menu Links */
+.hero .menu-items li a {
+    text-decoration: none; 
+    font-size: 18px;
+    font-weight: 500;
+    color: #333; 
+    padding: 8px 12px;
+    transition: color 0.3s, background-color 0.3s; 
+    border-radius: 5px;
+}
+
+/* Hover Effect */
+.hero .menu-items li a:hover {
+    color: white;
+    background-color: #007BFF; 
+}
+
+
+.header img:first-child {
+    width: 120px;
+    margin-bottom: 40px;
+    
+}
+
+.header h1 {
+    font-size: 64px;
+    font-weight: 800;
+    letter-spacing: -2px;
+    max-width: 600px;
+    margin-left: auto;
+}
+
+.header p {
+    margin-top: 10px;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-left: auto;
+    display: block;
+    max-width: 600px;
+}
+
+/* LOGOS */
+.logos {
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;       
+    gap: 70px;
+    margin-top: 100px;
+}
+
+/* ABOUT */
+.About {
+    display: flex;
+    flex-direction: column;   
+    align-items: center;    
+    padding: 100px;
+}
+
+/* First paragraph */
+.small-text {
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* Second paragraph */
+.main-text {
+    font-size: 20px;
+    color: #444;
+}
+
+/* PROJECT SECTION */
+.Parapictures {
+    padding: 80px;
+}
+
+.parapictures {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 60px;
+}
+
+.parapictures > div {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-direction: row;
+}
+
+.parapictures > div > div {
+    flex: 1;
+}
+
+.parapictures > div > img {
+    flex: 1;
+}
+
+.parapictures h1 {
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.parapictures p {
+    font-size: 13px;
+    color: #555;
+    margin: 10px 0 20px;
+}
+
+.parapictures img {
+    width: 100%;
+    flex: 1;
+    filter: grayscale(100%);
+}
+
+
+/* MORE PROJECTS */
+
+
+/* THOUGHTFUL PROCESS */
+section[class="Thoughtful Process"] {
+    padding: 80px;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.Thoughtful {
+    grid-column: 1;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.Thoughtful h1 {
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.Thoughtful p {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #666;
+}
+
+/* GRID PROCESS */
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.ANALYSIS,
+.RESEARCH,
+.DESIGN,
+.DEVELOPMENT,
+.ONBOARDING,
+.SUPPORT {
+    border: 1px solid #ddd;
+    padding: 30px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 300px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.ANALYSIS {
+    background-image: url('./images/Analysis.png');
+}
+
+.RESEARCH {
+    background-image: url('./images/Research.png');
+}
+
+.DESIGN {
+    background-image: url('./images/Design.png');
+}
+
+.DEVELOPMENT {
+    background-image: url('./images/Development.png');
+}
+
+.ONBOARDING {
+    background-image: url('./images/Onboarding.png');
+}
+
+.SUPPORT {
+    background-image: url('./images/Support.png');
+}
+
+.ANALYSIS img,
+.RESEARCH img,
+.DESIGN img,
+.DEVELOPMENT img,
+.ONBOARDING img,
+.SUPPORT img {
+    display: flex;
+}
+
+.ANALYSIS h1,
+.RESEARCH h1,
+.DESIGN h1,
+.DEVELOPMENT h1,
+.ONBOARDING h1,
+.SUPPORT h1 {
+    font-size: 14px;
+    margin-bottom: 10px;
+    margin-top: 0;
+    padding: 15px;
+    position: relative;
+    z-index: 1;
+}
+
+.ANALYSIS p,
+.RESEARCH p,
+.DESIGN p,
+.DEVELOPMENT p,
+.ONBOARDING p,
+.SUPPORT p {
+    font-size: 13px;
+    color: #555;
+    padding: 0 15px 15px 15px;
+    margin: 0;
+    position: relative;
+    z-index: 1;
+}
+
+/* HUMBLE BRAG */
+section[class="HUMBLE BRAG"] {
+    padding: 80px;
+}
+
+.HUMBLE h1 {
+    font-size: 60px;
+}
+
+.HUMBLE {
+    text-align: center;
+}
+
+.HUMBLE h1:first-of-type {
+    text-align: center;
+}
+
+.HUMBLE p:first-of-type {
+    text-align: center;
+}
+
+.HUMBLE p {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.HUMBLE img {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.HUMBLE img:nth-child(4),
+.HUMBLE img:nth-child(6) {
+    width: 25%;
+    margin-left: auto;
+    display: block;
+}
+
+.HUMBLE img:nth-child(5) {
+    width: 45%;
+    margin-left: auto;
+    display: block;
+}
+
+/* FOOTER */
+.footer {
+    padding: 60px 80px;
+    border-top: 1px solid #ddd;
+}
+
+.footer img:first-child {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.footer img:last-child {
+    width: 50%;
+    margin-left: auto;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.last {
+    background: #000;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.last ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.last ul li a {
+    text-decoration: none;
+    color: #ccc;
+    transition: 0.3s;
+}
+
+.last ul li a:hover {
+    color: grey;
+}
+
+
+.footer-container p {
+    font-size: 14px;
+}
+
+.footer-container a {
+    color: #777;
+    text-decoration: none;
+}
+
+.footer-container a:hover {
+    color: grey;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 40px;
+    }
+
+    .parapictures {
+        grid-template-columns: 1fr;
+    }
+
+    .Hero,
+    .Parapictures,
+    section[class="Thoughtful Process"],
+    section[class="HUMBLE BRAG"],
+    .footer {
+        padding: 40px 20px;
+    }
+}
